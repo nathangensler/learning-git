@@ -6,8 +6,13 @@ using namespace std;
 
 
 int joe(){
-  return 12309;   
+  return 12309;
 }
+
+string depression(){
+  return "Dream harder while the world collapses :)";
+}
+
 
 int main () {
   cout << "Hello World" << endl;
