@@ -10,8 +10,10 @@ int joe(){
 }
 
 string depression(){
-  return "Dream harder while the world collapses :)";
+  return "fourty five";
 }   
+
+
 
    
 int main () {
