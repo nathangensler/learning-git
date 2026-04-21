@@ -17,9 +17,11 @@ string depression(){
   return "Dream harder while the world collapses :)";
 }   
 
-    
 
 
+
+   
+>>>>>>> mybranch
 int main () {
   cout << "Hello World" << endl;
      
